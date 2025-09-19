@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MMusadFolder\\3D\\3D-portifolio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Projects.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Sections\\Projects.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Project.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Project.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Loader.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Loader.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\HeroText.jsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\HeroText.jsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Glope.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Glope.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\OrbitingCircles.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\OrbitingCircles.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\ParallaxBackground.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ParallaxBackground.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\About.jsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Sections\\About.jsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\FrameWorks.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\FrameWorks.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\CopyEmailButton.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\CopyEmailButton.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\FlipWords.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\FlipWords.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Card.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Card.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Sections\\Navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Hero.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Sections\\Hero.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Astronaut.jsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Astronaut.jsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\shims\\with-selector-default.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\shims\\with-selector-default.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\3D\\3D-portifolio\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Project.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Project.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Project.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Project.jsx",
+              "RelativeToolTip": "src\\components\\Project.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-25T18:06:07.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Projects.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Projects.jsx",
+              "RelativeDocumentMoniker": "src\\Sections\\Projects.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Projects.jsx",
+              "RelativeToolTip": "src\\Sections\\Projects.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-25T14:04:37.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "About.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\About.jsx",
+              "RelativeDocumentMoniker": "src\\Sections\\About.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\About.jsx",
+              "RelativeToolTip": "src\\Sections\\About.jsx",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAgwGgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-19T12:26:32.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParallaxBackground.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\ParallaxBackground.jsx",
+              "RelativeDocumentMoniker": "src\\components\\ParallaxBackground.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\ParallaxBackground.jsx",
+              "RelativeToolTip": "src\\components\\ParallaxBackground.jsx",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-10T15:08:02.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Loader.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Loader.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Loader.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Loader.jsx",
+              "RelativeToolTip": "src\\components\\Loader.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-10T15:11:35.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\App.jsx",
+              "RelativeDocumentMoniker": "src\\App.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\App.jsx",
+              "RelativeToolTip": "src\\App.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-09T13:15:35.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrbitingCircles.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\OrbitingCircles.jsx",
+              "RelativeDocumentMoniker": "src\\components\\OrbitingCircles.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\OrbitingCircles.jsx",
+              "RelativeToolTip": "src\\components\\OrbitingCircles.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-20T14:16:31.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HeroText.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\HeroText.jsx",
+              "RelativeDocumentMoniker": "src\\components\\HeroText.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\HeroText.jsx",
+              "RelativeToolTip": "src\\components\\HeroText.jsx",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAEMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-10T15:09:28.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Glope.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Glope.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Glope.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Glope.jsx",
+              "RelativeToolTip": "src\\components\\Glope.jsx",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-20T08:27:31.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FlipWords.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\FlipWords.jsx",
+              "RelativeDocumentMoniker": "src\\components\\FlipWords.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\FlipWords.jsx",
+              "RelativeToolTip": "src\\components\\FlipWords.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-10T15:15:38.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CopyEmailButton.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\CopyEmailButton.jsx",
+              "RelativeDocumentMoniker": "src\\components\\CopyEmailButton.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\CopyEmailButton.jsx",
+              "RelativeToolTip": "src\\components\\CopyEmailButton.jsx",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-20T09:03:23.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrameWorks.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\FrameWorks.jsx",
+              "RelativeDocumentMoniker": "src\\components\\FrameWorks.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\FrameWorks.jsx",
+              "RelativeToolTip": "src\\components\\FrameWorks.jsx",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-20T13:46:48.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Card.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Card.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Card.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Card.jsx",
+              "RelativeToolTip": "src\\components\\Card.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-19T14:47:03.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Navbar.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Navbar.jsx",
+              "RelativeDocumentMoniker": "src\\Sections\\Navbar.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Navbar.jsx",
+              "RelativeToolTip": "src\\Sections\\Navbar.jsx",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAQwGMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-09T13:44:17.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Hero.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Hero.jsx",
+              "RelativeDocumentMoniker": "src\\Sections\\Hero.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\Sections\\Hero.jsx",
+              "RelativeToolTip": "src\\Sections\\Hero.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-10T14:52:54.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Astronaut.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Astronaut.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Astronaut.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\components\\Astronaut.jsx",
+              "RelativeToolTip": "src\\components\\Astronaut.jsx",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-10T15:07:17.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\vite.config.js",
+              "RelativeDocumentMoniker": "vite.config.js",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\vite.config.js",
+              "RelativeToolTip": "vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-09T13:12:31.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "with-selector-default.js",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\shims\\with-selector-default.js",
+              "RelativeDocumentMoniker": "src\\shims\\with-selector-default.js",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\shims\\with-selector-default.js",
+              "RelativeToolTip": "src\\shims\\with-selector-default.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-17T08:00:09.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "package-lock.json",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\package-lock.json",
+              "RelativeDocumentMoniker": "package-lock.json",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\package-lock.json",
+              "RelativeToolTip": "package-lock.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T13:30:16.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "tailwind.config.js",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\tailwind.config.js",
+              "RelativeDocumentMoniker": "tailwind.config.js",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\tailwind.config.js",
+              "RelativeToolTip": "tailwind.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-09T13:22:25.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-09T13:14:37.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "main.jsx",
+              "DocumentMoniker": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\main.jsx",
+              "RelativeDocumentMoniker": "src\\main.jsx",
+              "ToolTip": "D:\\MMusadFolder\\3D\\3D-portifolio\\src\\main.jsx",
+              "RelativeToolTip": "src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-09T13:00:44.68Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
